@@ -1,0 +1,408 @@
+# note header images (見出し画像, 1280×670) for note.com/takumiaiengineer: 40 paper-craft
+# miniatures made with ChatGPT from prompts.md. Copy to notes/covers/ once the images are made.
+#
+# scripts/crosspost.mjs gives each new note post an image: first the ones used least so far (so
+# all 40 are used before any repeats), and among those the one whose keywords best match the
+# article (a keyword equal to one of its topics counts 3, one in its title 2). Your own
+# notes/<slug>.png or .jpg always wins.
+
+- id: takumi-01
+  theme: 見積もり・発注
+  original: 01.png
+  y: 0.5
+  keywords:
+    - "見積"
+    - "見積もり"
+    - "発注"
+    - "費用"
+    - "相見積"
+- id: takumi-02
+  theme: 開発会社の選び方
+  original: 02.png
+  y: 0.5
+  keywords:
+    - "発注先"
+    - "開発会社"
+    - "外注"
+    - "選び方"
+    - "vendor"
+- id: takumi-03
+  theme: Excel・転記作業
+  original: 03.png
+  y: 0.5
+  keywords:
+    - "excel"
+    - "転記"
+    - "スプレッドシート"
+    - "集計"
+    - "手作業"
+- id: takumi-04
+  theme: 業務自動化
+  original: 04.png
+  y: 0.5
+  keywords:
+    - "自動化"
+    - "automation"
+    - "rpa"
+    - "効率化"
+    - "業務改善"
+- id: takumi-05
+  theme: 問い合わせ・チャットボット
+  original: 05.png
+  y: 0.5
+  keywords:
+    - "chatbot"
+    - "チャットボット"
+    - "問い合わせ"
+    - "faq"
+    - "自動応答"
+- id: takumi-06
+  theme: 社内文書RAG・検索
+  original: 06.png
+  y: 0.5
+  keywords:
+    - "rag"
+    - "検索"
+    - "社内文書"
+    - "ナレッジ"
+    - "ベクトル"
+- id: takumi-07
+  theme: 誤回答・ハルシネーション対策
+  original: 07.png
+  y: 0.5
+  keywords:
+    - "ハルシネーション"
+    - "誤回答"
+    - "根拠"
+    - "参照元"
+    - "ファクトチェック"
+- id: takumi-08
+  theme: AIの評価・テスト
+  original: 08.png
+  y: 0.5
+  keywords:
+    - "評価"
+    - "evaluation"
+    - "精度"
+    - "テスト"
+    - "検証"
+- id: takumi-09
+  theme: AIエージェント
+  original: 09.png
+  y: 0.5
+  keywords:
+    - "agent"
+    - "エージェント"
+    - "mcp"
+    - "ツール"
+    - "自律"
+- id: takumi-10
+  theme: LLM API・コスト
+  original: 10.png
+  y: 0.5
+  keywords:
+    - "llm"
+    - "api"
+    - "claude"
+    - "openai"
+    - "トークン"
+- id: takumi-11
+  theme: プロンプト・指示設計
+  original: 11.png
+  y: 0.5
+  keywords:
+    - "prompt"
+    - "プロンプト"
+    - "指示"
+    - "構造化"
+    - "出力形式"
+- id: takumi-12
+  theme: 生成AIの社内ルール
+  original: 12.png
+  y: 0.5
+  keywords:
+    - "生成ai"
+    - "導入"
+    - "ガイドライン"
+    - "社内ルール"
+    - "利用規程"
+- id: takumi-13
+  theme: 個人情報・データ保護
+  original: 13.png
+  y: 0.5
+  keywords:
+    - "個人情報"
+    - "privacy"
+    - "データ保護"
+    - "情報漏えい"
+    - "マスキング"
+- id: takumi-14
+  theme: 脆弱性・セキュリティ更新
+  original: 14.png
+  y: 0.5
+  keywords:
+    - "security"
+    - "脆弱性"
+    - "セキュリティ"
+    - "アップデート"
+    - "パッチ"
+- id: takumi-15
+  theme: ログイン・認証
+  original: 15.png
+  y: 0.5
+  keywords:
+    - "認証"
+    - "auth"
+    - "パスワード"
+    - "二要素"
+    - "ログイン"
+- id: takumi-16
+  theme: バックアップ・復旧
+  original: 16.png
+  y: 0.5
+  keywords:
+    - "backup"
+    - "バックアップ"
+    - "復旧"
+    - "障害"
+    - "データ消失"
+- id: takumi-17
+  theme: WordPress・サイト保守
+  original: 17.png
+  y: 0.5
+  keywords:
+    - "wordpress"
+    - "プラグイン"
+    - "保守"
+    - "テーマ"
+    - "更新"
+- id: takumi-18
+  theme: サイトリニューアル
+  original: 18.png
+  y: 0.5
+  keywords:
+    - "リニューアル"
+    - "ホームページ"
+    - "webサイト"
+    - "移行"
+    - "引き継ぎ"
+- id: takumi-19
+  theme: 表示速度・高速化
+  original: 19.png
+  y: 0.5
+  keywords:
+    - "performance"
+    - "表示速度"
+    - "高速化"
+    - "core web vitals"
+    - "画像最適化"
+- id: takumi-20
+  theme: ネットショップ・Shopify
+  original: 20.png
+  y: 0.5
+  keywords:
+    - "shopify"
+    - "ec"
+    - "ネットショップ"
+    - "通販"
+    - "カート"
+- id: takumi-21
+  theme: 在庫・受注管理
+  original: 21.png
+  y: 0.5
+  keywords:
+    - "在庫"
+    - "受注"
+    - "出荷"
+    - "物流"
+    - "在庫管理"
+- id: takumi-22
+  theme: 予約システム
+  original: 22.png
+  y: 0.5
+  keywords:
+    - "予約"
+    - "予約システム"
+    - "カレンダー"
+    - "来店"
+    - "スケジュール"
+- id: takumi-23
+  theme: 業務システム・管理画面
+  original: 23.png
+  y: 0.5
+  keywords:
+    - "管理画面"
+    - "業務システム"
+    - "社内ツール"
+    - "crud"
+    - "システム開発"
+- id: takumi-24
+  theme: 古いシステム・属人化
+  original: 24.png
+  y: 0.5
+  keywords:
+    - "レガシー"
+    - "属人化"
+    - "古いシステム"
+    - "ブラックボックス"
+    - "引き継ぎ"
+- id: takumi-25
+  theme: クラウド・サーバー
+  original: 25.png
+  y: 0.5
+  keywords:
+    - "cloud"
+    - "aws"
+    - "サーバー"
+    - "クラウド"
+    - "インフラ"
+- id: takumi-26
+  theme: クラウド・ITの費用削減
+  original: 26.png
+  y: 0.5
+  keywords:
+    - "費用削減"
+    - "料金"
+    - "コスト"
+    - "コスト最適化"
+    - "サブスク"
+- id: takumi-27
+  theme: データ分析・ダッシュボード
+  original: 27.png
+  y: 0.5
+  keywords:
+    - "dashboard"
+    - "分析"
+    - "可視化"
+    - "kpi"
+    - "レポート"
+- id: takumi-28
+  theme: データ連携・API
+  original: 28.png
+  y: 0.5
+  keywords:
+    - "api連携"
+    - "連携"
+    - "webhook"
+    - "csv"
+    - "データ連携"
+- id: takumi-29
+  theme: スマホアプリ
+  original: 29.png
+  y: 0.5
+  keywords:
+    - "アプリ"
+    - "スマホ"
+    - "app"
+    - "ios"
+    - "android"
+- id: takumi-30
+  theme: コードレビュー・品質
+  original: 30.png
+  y: 0.5
+  keywords:
+    - "コードレビュー"
+    - "レビュー"
+    - "品質"
+    - "リファクタリング"
+    - "typescript"
+- id: takumi-31
+  theme: テスト・CI/CD
+  original: 31.png
+  y: 0.5
+  keywords:
+    - "ci"
+    - "テスト"
+    - "自動テスト"
+    - "デプロイ"
+    - "github actions"
+- id: takumi-32
+  theme: 監視・障害対応
+  original: 32.png
+  y: 0.5
+  keywords:
+    - "監視"
+    - "monitoring"
+    - "アラート"
+    - "ログ"
+    - "障害対応"
+- id: takumi-33
+  theme: データベース・SQL
+  original: 33.png
+  y: 0.5
+  keywords:
+    - "database"
+    - "データベース"
+    - "sql"
+    - "postgresql"
+    - "mysql"
+- id: takumi-34
+  theme: Python・スクリプト
+  original: 34.png
+  y: 0.5
+  keywords:
+    - "python"
+    - "スクリプト"
+    - "バッチ"
+    - "スクレイピング"
+    - "自動処理"
+- id: takumi-35
+  theme: 要件定義・プロジェクト進行
+  original: 35.png
+  y: 0.5
+  keywords:
+    - "要件定義"
+    - "仕様"
+    - "プロジェクト"
+    - "進め方"
+    - "打ち合わせ"
+- id: takumi-36
+  theme: 補助金・IT投資
+  original: 36.png
+  y: 0.5
+  keywords:
+    - "補助金"
+    - "it導入補助金"
+    - "予算"
+    - "投資"
+    - "費用対効果"
+- id: takumi-37
+  theme: 規制・ルールのニュース
+  original: 37.png
+  y: 0.5
+  keywords:
+    - "規制"
+    - "法律"
+    - "ai法"
+    - "著作権"
+    - "法改正"
+- id: takumi-38
+  theme: 新しいAIモデル・新機能
+  original: 38.png
+  y: 0.5
+  keywords:
+    - "新機能"
+    - "リリース"
+    - "発表"
+    - "新モデル"
+    - "ニュース"
+- id: takumi-39
+  theme: 社内の情報共有
+  original: 39.png
+  y: 0.5
+  keywords:
+    - "情報共有"
+    - "slack"
+    - "チャット"
+    - "リモート"
+    - "社内連絡"
+- id: takumi-40
+  theme: 学び・スキルアップ
+  original: 40.png
+  y: 0.5
+  keywords:
+    - "学習"
+    - "スキル"
+    - "研修"
+    - "初心者"
+    - "入門"
