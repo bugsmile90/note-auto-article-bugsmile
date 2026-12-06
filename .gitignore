@@ -10,6 +10,3 @@ factcheck-report.*
 
 # The pipeline guide stays on this computer only (removed from GitHub on 2026-11-12)
 /README.md
-
-# Cover originals for takumiaiengineer stay on this computer; the cropped copies go in notes/covers/
-/note-covers-takumi/*.png
