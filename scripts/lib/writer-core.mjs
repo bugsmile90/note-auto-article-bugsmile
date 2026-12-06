@@ -92,9 +92,10 @@ export function loadConfig(root) {
 }
 
 const HISTORY = (root) => path.join(root, "autopilot", "history.json");
-// Titles the other note account (rosy_condor7168, bugsmile90/note-auto) already used, so this
-// account never writes the same topic: autopilot/other-account.json, refreshed by the Write
-// workflow when the OTHER_REPO_TOKEN secret is set (otherwise the copy made on 2026-12-07).
+// Titles the author's other note accounts already used (shanaiai: codemonkey0612.github.io;
+// rosy_condor7168: bugsmile90/note-auto), so this account never writes the same topic:
+// autopilot/other-account.json, refreshed by the Write workflow when the OTHER_REPO_TOKEN
+// secret is set (otherwise the copy made on 2026-12-07).
 export const otherAccountTitles = (root) => {
   const file = path.join(root, "autopilot", "other-account.json");
   return fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")).titles ?? []).filter((t) => typeof t === "string") : [];
@@ -656,7 +657,7 @@ export async function autowrite({ root, profile, config, now = new Date(), steps
     const usage = emptyUsage();
     const pillar = pickPillar(config, readHistory(root));
     const recentTitles = [
-      ...new Set([...otherAccountTitles(root).slice(-60), ...[...anchors(root).map((a) => a.data.title), ...readHistory(root).map((h) => h.title)].slice(-60)].filter(Boolean)),
+      ...new Set([...otherAccountTitles(root).slice(-150), ...[...anchors(root).map((a) => a.data.title), ...readHistory(root).map((h) => h.title)].slice(-60)].filter(Boolean)),
     ];
     // Zenn gets this one only if its last upload was long enough ago; otherwise note and Qiita only.
     const toZenn = zennUploadDue(root, now, every);

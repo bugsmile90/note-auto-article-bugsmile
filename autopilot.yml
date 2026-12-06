@@ -81,25 +81,14 @@ zenn:
                           # it again. If Zenn still doesn't take it, the run fails and it's left
                           # alone. Pages that are 403 (Zenn holds them) are never touched.
 
-# What to write about. The writer rotates through these by weight, so roughly 3 in 11 posts are
-# stories from your own projects, 3 in 11 about small-business problems, 3 in 11 about AI and
-# software work and 2 in 11 about recent technology news. Each morning's topic goes out on Qiita
+# What to write about. The writer rotates through these by weight, so roughly 3 in 8 posts are
+# about small-business problems, 3 in 8 about AI and software work and 2 in 8 about recent
+# technology news. No case stories here (2026-12-07): the author's project stories belong to
+# note.com/shanaiai (codemonkey0612.github.io), so this account stays clearly different. Each morning's topic goes out on Qiita
 # (engineers, with code) and note (general readers, in note's style; note_version above), and
 # every few days on Zenn too (the article as written, for the pillar's audience), so no
 # audience is left out.
 pillars:
-  - id: case-story
-    weight: 3
-    label: 案件の実録（自分の現場で起きた問題と、その解決）
-    audience: engineer
-    brief: >-
-      One of the author's real projects (cases), told as a first-hand story: the problem as it
-      looked at the start, what was considered and chosen and why, the result with the case's
-      exact numbers, and what someone facing the same problem should do first. Name the case in
-      `cases`. Only the case's facts count as experience: explain general technique as general
-      technique (with sources) or as a plainly hypothetical 「たとえば」 example, and never add
-      details the case doesn't give. Real numbers, real decisions and a clear lesson are what
-      readers like most, engineers and non-engineers alike.
   - id: sme
     weight: 3
     label: 中小企業が抱える技術課題と、その解決策
@@ -139,3 +128,4 @@ avoid:
   - 未発表の情報、噂、リーク
   - ランサーズ以外の外部との契約や連絡を促すこと（ご相談はすべてランサーズ経由）
   - 実在しない事例・顧客・数字・引用を作ること
+  - 著者の案件（cases）を主題にした実録・体験談や、案件の数字（「約70%短縮」など）を前面に出したタイトル（案件は本文で根拠として短く触れる程度まで。実録はnote.com/shanaiaiの担当）

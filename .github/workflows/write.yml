@@ -38,6 +38,7 @@ jobs:
     timeout-minutes: 60
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      OTHER_REPO_TOKEN: ${{ secrets.OTHER_REPO_TOKEN }}
     steps:
       # The branch as it is now, not as it was when the run was queued: a try that waited for
       # the one before it must see the articles that one wrote.
@@ -53,25 +54,48 @@ jobs:
 
       - run: npm ci
 
-      # Titles the other note account (bugsmile90/note-auto) has written, so this one picks other
-      # topics. Needs OTHER_REPO_TOKEN: a fine-grained token with read access to that repo's
-      # contents. Without it the last saved list (autopilot/other-account.json) is used.
-      - name: Refresh the other account's titles
-        env:
-          GH_TOKEN: ${{ secrets.OTHER_REPO_TOKEN }}
-        if: env.GH_TOKEN != ''
+      # Titles the author's other note accounts have used, so this one picks other topics:
+      # shanaiai (codemonkey0612/codemonkey0612.github.io) and rosy_condor7168 (bugsmile90/note-auto).
+      # Needs OTHER_REPO_TOKEN: a token that can read both repos' contents. Without it (or when a
+      # repo can't be read) the saved list in autopilot/other-account.json is used as it is.
+      - name: Get the shanaiai repo
+        if: env.OTHER_REPO_TOKEN != ''
         continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          repository: codemonkey0612/codemonkey0612.github.io
+          token: ${{ secrets.OTHER_REPO_TOKEN }}
+          path: .other/shanaiai
+          sparse-checkout: |
+            autopilot
+            articles
+            off-zenn
+            notes
+            note-src
+            public
+            qiita
+
+      - name: Get the rosy_condor7168 repo
+        if: env.OTHER_REPO_TOKEN != ''
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          repository: bugsmile90/note-auto
+          token: ${{ secrets.OTHER_REPO_TOKEN }}
+          path: .other/rosy
+          sparse-checkout: |
+            autopilot
+            articles
+            off-zenn
+            notes
+            note-src
+
+      - name: Add the other accounts' titles
         run: |
-          set -o pipefail
-          tmp="$(mktemp -d)"
-          for f in history note qiita; do
-            gh api -H "Accept: application/vnd.github.raw" "repos/bugsmile90/note-auto/contents/autopilot/$f.json" > "$tmp/$f.json" || echo '[]' > "$tmp/$f.json"
-          done
-          node -e '
-            const fs = require("fs"); const d = process.argv[1]; const t = new Set();
-            for (const f of ["history", "note", "qiita"]) for (const h of JSON.parse(fs.readFileSync(`${d}/${f}.json`, "utf8"))) if (h.title && h.status !== "failed") t.add(h.title);
-            fs.writeFileSync("autopilot/other-account.json", JSON.stringify({ account: "rosy_condor7168", repo: "bugsmile90/note-auto", titles: [...t] }, null, 2) + "\n");
-            console.log(`${t.size} titles from the other account`);' "$tmp"
+          node scripts/other-titles.mjs \
+            "shanaiai (codemonkey0612/codemonkey0612.github.io)" .other/shanaiai \
+            "rosy_condor7168 (bugsmile90/note-auto)" .other/rosy
+          rm -rf .other
 
       - name: Write the next articles
         id: write
