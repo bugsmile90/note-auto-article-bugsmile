@@ -1,0 +1,112 @@
+# Writes the next articles on its own (scripts/autowrite.mjs; settings in autopilot.yml).
+# Every morning (GitHub's schedule below; it starts runs late or drops some, so there are three
+# tries and a later one only does what's still open, within the day's budget; the Cloudflare
+# clock Worker of note-auto does not start this repo), and whenever autopilot.yml changes, it
+# fills the open mornings:
+# picks a topic, researches it, writes and checks the article and schedules it for 09:00, one
+# for every morning. Every few days (Zenn's posting limit; autopilot.yml zenn.every_days) the
+# article goes to Zenn (articles/), otherwise it stays in off-zenn/. With `qiita: daily` and
+# `note_version: true` each morning's article also gets its own Qiita article (qiita/<slug>.md)
+# and note article (note-src/<slug>.md), which the Publish workflow posts at 09:00.
+# mode: auto commits to main; mode: review opens a pull request instead (merge to publish).
+# Needs the ANTHROPIC_API_KEY secret. A morning that couldn't be filled fails the run, so
+# GitHub emails you; the failed draft is kept unpublished in off-zenn/ to look at.
+name: Write articles
+
+on:
+  schedule:
+    # Not on the hour, when GitHub drops the most scheduled runs.
+    - cron: "13 19 * * *" # 04:13 JST
+    - cron: "13 20 * * *" # 05:13 JST
+    - cron: "13 21 * * *" # 06:13 JST
+  push:
+    branches: [main]
+    paths: ["autopilot.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: write-articles
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      # The branch as it is now, not as it was when the run was queued: a try that waited for
+      # the one before it must see the articles that one wrote.
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      # Titles the other note account (bugsmile90/note-auto) has written, so this one picks other
+      # topics. Needs OTHER_REPO_TOKEN: a fine-grained token with read access to that repo's
+      # contents. Without it the last saved list (autopilot/other-account.json) is used.
+      - name: Refresh the other account's titles
+        env:
+          GH_TOKEN: ${{ secrets.OTHER_REPO_TOKEN }}
+        if: env.GH_TOKEN != ''
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          tmp="$(mktemp -d)"
+          for f in history note qiita; do
+            gh api -H "Accept: application/vnd.github.raw" "repos/bugsmile90/note-auto/contents/autopilot/$f.json" > "$tmp/$f.json" || echo '[]' > "$tmp/$f.json"
+          done
+          node -e '
+            const fs = require("fs"); const d = process.argv[1]; const t = new Set();
+            for (const f of ["history", "note", "qiita"]) for (const h of JSON.parse(fs.readFileSync(`${d}/${f}.json`, "utf8"))) if (h.title && h.status !== "failed") t.add(h.title);
+            fs.writeFileSync("autopilot/other-account.json", JSON.stringify({ account: "rosy_condor7168", repo: "bugsmile90/note-auto", titles: [...t] }, null, 2) + "\n");
+            console.log(`${t.size} titles from the other account`);' "$tmp"
+
+      - name: Write the next articles
+        id: write
+        run: node scripts/autowrite.mjs
+
+      # Runs even when a morning failed, so the run history and the failed draft are kept.
+      - name: Publish (mode auto) or open a pull request (mode review)
+        if: always() && steps.write.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ steps.write.outputs.mode }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          names="$(git status --porcelain -uall -- articles off-zenn | awk '{print $NF}' | xargs -rn1 basename | sort -u | tr '\n' ' ')"
+          if [ "$MODE" = "review" ]; then
+            branch="autopilot/$(date -u +%Y%m%d-%H%M)"
+            git switch -c "$branch"
+            git add articles
+            if [ -d qiita ]; then git add qiita; fi
+            if [ -d note-src ]; then git add note-src; fi
+            if [ -d off-zenn ]; then git add off-zenn; fi
+            git commit -m "Autopilot: ${names}"
+            git push origin "$branch"
+            gh pr create --base main --head "$branch" --title "Autopilot: ${names}" \
+              --body "Written and checked by the autopilot; see the Write articles run for the checks. Merge to publish at the scheduled morning, or close to drop it."
+            git switch main
+            git add autopilot
+            git commit -m "Autopilot: record run (in review)"
+          else
+            git add articles autopilot
+            if [ -d qiita ]; then git add qiita; fi
+            if [ -d note-src ]; then git add note-src; fi
+            if [ -d off-zenn ]; then git add off-zenn; fi
+            git commit -m "Autopilot: ${names:-Qiita and note articles}"
+          fi
+          git pull --rebase origin main
+          git push origin HEAD:main

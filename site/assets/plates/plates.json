@@ -1,0 +1,569 @@
+{
+  "about": {
+    "tone": "light",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.62,
+    "source": "about.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "about@2x.png"
+  },
+  "contact": {
+    "tone": "light",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "contact.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "contact@2x.png"
+  },
+  "deco-glints": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "deco-glints.png"
+  },
+  "deco-gold-leaves": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "deco-gold-leaves.png"
+  },
+  "deco-pearl": {
+    "kind": "section",
+    "w": 1024,
+    "h": 1024,
+    "source": "deco-pearl.png"
+  },
+  "deco-ribbon": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "deco-ribbon.png"
+  },
+  "deco-sakura-a": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "deco-sakura-a.png"
+  },
+  "deco-sakura-b": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "deco-sakura-b.png"
+  },
+  "deco-silk-wave": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "deco-silk-wave.png"
+  },
+  "expertise": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.5,
+    "source": "expertise.png"
+  },
+  "home": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "home.png"
+  },
+  "portal": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "portal.png"
+  },
+  "pricing": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.6,
+    "source": "pricing.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "pricing@2x.png"
+  },
+  "reel-poster": {
+    "kind": "section",
+    "w": 1920,
+    "h": 817,
+    "source": "reel-poster.png"
+  },
+  "reviews": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.62,
+    "source": "reviews.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "reviews@2x.png"
+  },
+  "sec-about-bio": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-about-bio.png"
+  },
+  "sec-about-constellation": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-about-constellation.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-about-constellation@2x.png"
+  },
+  "sec-about-cta": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-about-cta.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-about-cta@2x.png"
+  },
+  "sec-about-steps": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-about-steps.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-about-steps@2x.png"
+  },
+  "sec-bubble": {
+    "kind": "section",
+    "w": 1254,
+    "h": 1254,
+    "source": "sec-bubble.png"
+  },
+  "sec-contact-side": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-contact-side.png"
+  },
+  "sec-home-cta": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-home-cta.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-home-cta@2x.png"
+  },
+  "sec-home-exp": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-home-exp.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-home-exp@2x.png"
+  },
+  "sec-home-hero": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-home-hero.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-home-hero@2x.png"
+  },
+  "sec-home-hero-m": {
+    "kind": "section",
+    "w": 1024,
+    "h": 1536,
+    "source": "sec-home-hero-m.png"
+  },
+  "sec-home-quote": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-home-quote.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-home-quote@2x.png"
+  },
+  "sec-home-reel": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-home-reel.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-home-reel@2x.png"
+  },
+  "sec-home-sel": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-home-sel.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-home-sel@2x.png"
+  },
+  "sec-home-selected": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-home-selected.png"
+  },
+  "sec-home-showreel": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-home-showreel.png"
+  },
+  "sec-manifesto": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-manifesto.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-manifesto@2x.png"
+  },
+  "sec-prices-steps": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-prices-steps.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-prices-steps@2x.png"
+  },
+  "sec-pricing-band": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-pricing-band.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-pricing-band@2x.png"
+  },
+  "sec-reviews-cta": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-reviews-cta.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-reviews-cta@2x.png"
+  },
+  "sec-service-cta": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-service-cta.png"
+  },
+  "sec-services-discovery": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-services-discovery.png"
+  },
+  "sec-services-inquiry": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-services-inquiry.png"
+  },
+  "sec-silk": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-silk.png"
+  },
+  "sec-tier-1": {
+    "kind": "section",
+    "w": 1254,
+    "h": 1254,
+    "source": "sec-tier-1.png"
+  },
+  "sec-tier-2": {
+    "kind": "section",
+    "w": 1254,
+    "h": 1254,
+    "source": "sec-tier-2.png"
+  },
+  "sec-tier-3": {
+    "kind": "section",
+    "w": 1254,
+    "h": 1254,
+    "source": "sec-tier-3.png"
+  },
+  "sec-works-next": {
+    "kind": "section",
+    "w": 1536,
+    "h": 1024,
+    "source": "sec-works-next.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "sec-works-next@2x.png"
+  },
+  "services": {
+    "tone": "light",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.66,
+    "source": "services.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "services@2x.png"
+  },
+  "svc-ai-apps": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "svc-ai-apps.png"
+  },
+  "svc-ai-chatbot": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "svc-ai-chatbot.png"
+  },
+  "svc-ai-consulting": {
+    "tone": "light",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "svc-ai-consulting.png"
+  },
+  "svc-ai-infra": {
+    "tone": "light",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "svc-ai-infra.png"
+  },
+  "svc-quality": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.76,
+    "source": "svc-quality.png"
+  },
+  "svc-shopify": {
+    "tone": "light",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "svc-shopify.png"
+  },
+  "svc-system": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "svc-system.png"
+  },
+  "svc-wordpress": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "svc-wordpress.png"
+  },
+  "work-a-worker": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "work-a-worker.png"
+  },
+  "work-elementor-corporate": {
+    "tone": "light",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.78,
+    "source": "work-elementor-corporate.png"
+  },
+  "work-firebase-medical": {
+    "tone": "light",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "work-firebase-medical.png"
+  },
+  "work-futoko-wordpress": {
+    "tone": "light",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "work-futoko-wordpress.png"
+  },
+  "work-go-to-market": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.64,
+    "source": "work-go-to-market.png"
+  },
+  "work-inkscape-svg": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.66,
+    "source": "work-inkscape-svg.png"
+  },
+  "work-insurance-lp": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.78,
+    "source": "work-insurance-lp.png"
+  },
+  "work-order-system": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "work-order-system.png"
+  },
+  "work-portal-form": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.74,
+    "source": "work-portal-form.png"
+  },
+  "work-repeat-client": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "work-repeat-client.png"
+  },
+  "work-stress-ai": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.76,
+    "source": "work-stress-ai.png"
+  },
+  "work-stress-features": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "work-stress-features.png"
+  },
+  "work-stress-multitenant": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "work-stress-multitenant.png"
+  },
+  "work-vulnerability-assessment": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "work-vulnerability-assessment.png"
+  },
+  "work-web-system": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.74,
+    "source": "work-web-system.png"
+  },
+  "work-wordpress-ui-design": {
+    "tone": "light",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.7,
+    "source": "work-wordpress-ui-design.png"
+  },
+  "works": {
+    "tone": "dark",
+    "w": 1536,
+    "h": 1024,
+    "mw": 1000,
+    "mh": 860,
+    "focus": 0.62,
+    "source": "works.png",
+    "w2": 3072,
+    "h2": 2048,
+    "source2x": "works@2x.png"
+  }
+}

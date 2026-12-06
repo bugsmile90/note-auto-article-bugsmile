@@ -1,0 +1,345 @@
+# All 20 Lancers packages (出品パッケージ), in the order of the Lancers profile,
+# read from https://www.lancers.jp/profile/navi_work on 2026-11-08.
+# Keep prices in sync with Lancers. Service pages show the plan tables of the
+# packages they list; /prices/ lists every package here.
+# cover / video: files under site/assets/, shown on the service pages
+# (the cover is also the page's share image). See README → Images and videos.
+
+"1319797":
+  title: "WordPressサイトの構築・移行・保守運用を行います"
+  cover: media/packages/1319797.webp   # cover image from the Lancers package
+  video: media/packages/1319797.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 48000
+      days: 7
+      desc: "最大3ページのWordPressサイトを構築。初期設定・スマホ対応・基本SEO・お問い合わせフォームに対応。修正1回まで。"
+    - name: スタンダード
+      price: 198000
+      days: 21
+      desc: "最大8ページのサイト構築・改修に対応。デザイン調整・SEO・高速化・セキュリティ設定・サイト移行を支援。修正2回まで。"
+    - name: プレミアム
+      price: 498000
+      days: 45
+      desc: "最大15ページの高機能サイトを構築。高度なデザイン・SEO・高速化・移行・API連携・保守運用まで対応。修正3回まで。"
+"1351569":
+  title: "ChatGPT・生成AIを活用した業務効率化AIアプリを開発します"
+  cover: media/packages/1351569.webp   # cover image from the Lancers package
+  video: media/packages/1351569.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 48000
+      days: 7
+      desc: "ChatGPT API等を活用した単機能AIアプリを開発。簡易UI・API連携1種類・基本動作テスト込み。修正1回まで。"
+    - name: スタンダード
+      price: 148000
+      days: 14
+      desc: "業務効率化向けAIアプリを開発。複数AI機能・簡易RAG・API連携2種類まで対応。操作説明・修正2回込み。"
+    - name: プレミアム
+      price: 348000
+      days: 30
+      desc: "企業向けAIシステムを開発。RAG・AIエージェント・管理画面・API連携3種類まで対応。導入支援・修正3回込み。"
+"1351735":
+  title: "高品質なWebサイト・ホームページを制作します"
+  cover: media/packages/1351735.webp   # cover image from the Lancers package
+  video: media/packages/1351735.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 98000
+      days: 7
+      desc: "最大5ページの高品質なホームページを制作。テンプレートを活用したデザイン・スマホ対応・お問い合わせフォーム・基本SEO設定に対応。※修正1回"
+    - name: スタンダード
+      price: 298000
+      days: 14
+      desc: "最大10ページの企業向けWebサイトを制作。デザインカスタマイズ・CMS更新機能・SEO内部対策・アクセス解析に対応。※修正2回"
+    - name: プレミアム
+      price: 698000
+      days: 30
+      desc: "最大20ページの高機能Webサイトを制作。オリジナルデザイン・CMS開発・AIチャットボット・外部API連携に対応。※修正3回"
+"1351723":
+  title: "WordPress・CMSで高品質なWebサイトを構築します"
+  cover: media/packages/1351723.webp   # cover image from the Lancers package
+  video: media/packages/1351723.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 98000
+      days: 7
+      desc: "WordPressで最大5ページのWebサイトを構築。既存テーマ設定・スマホ対応・お問い合わせフォーム・基本SEO対策に対応。※修正1回"
+    - name: スタンダード
+      price: 298000
+      days: 14
+      desc: "WordPressで最大10ページの企業サイトを構築。デザイン調整・カスタム投稿・SEO内部対策・アクセス解析に対応。※修正2回"
+    - name: プレミアム
+      price: 698000
+      days: 30
+      desc: "最大20ページの高機能CMSサイトを構築。独自デザイン・カスタム機能・外部API連携・AIチャットボットに対応。※修正3回"
+"1319670":
+  title: "民泊・求人向けの高機能マッチングシステムを要件定義から開発運用まで一括構築します"
+  cover: media/packages/1319670.webp   # cover image from the Lancers package
+  video: media/packages/1319670.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 298000
+      days: 30
+      desc: "ユーザー登録 / ログイン機能、プロフィール作成、検索機能、シンプルなマッチングロジック、管理画面（簡易版）、カスタマイズ：軽微な調整のみ"
+    - name: スタンダード
+      price: 798000
+      days: 60
+      desc: "ベーシック内容すべて、詳細検索、チャット機能、通知機能（メール）、予約 / 応募管理機能、管理画面（分析機能付き）、カスタマイズ：中規模対応"
+    - name: プレミアム
+      price: 1480000
+      days: 90
+      desc: "スタンダード内容すべて、独自マッチングアルゴリズム設計、オンライン決済機能（Stripe等）、スマホ最適化UI設計、API連携、フルカスタマイズ対応"
+"1351689":
+  title: "Shopify・ECサイトを売上向上を目指して構築します"
+  cover: media/packages/1351689.webp   # cover image from the Lancers package
+  video: media/packages/1351689.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 98000
+      days: 7
+      desc: "Shopifyの基本テーマを活用し、商品10点までのECサイトを構築。決済・配送設定、スマホ対応、基本SEO対策を含みます。※修正1回"
+    - name: スタンダード
+      price: 298000
+      days: 14
+      desc: "Shopifyで商品30点までの本格ECサイトを構築。デザイン調整、SEO対策、購入導線改善、決済・配送設定に対応。※修正2回"
+    - name: プレミアム
+      price: 698000
+      days: 30
+      desc: "Shopifyで商品100点までの高機能ECサイトを構築。独自デザイン、外部API連携、SEO・購入導線最適化まで対応。※修正3回"
+"1351631":
+  title: "AWS・Azureで生成AI基盤とクラウド環境を構築します"
+  cover: media/packages/1351631.webp   # cover image from the Lancers package
+  video: media/packages/1351631.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 98000
+      days: 7
+      desc: "AWS・Azure等で生成AIの検証環境を構築。LLM API連携・基本設定・簡易手順書を提供します。※修正1回"
+    - name: スタンダード
+      price: 298000
+      days: 14
+      desc: "業務利用向けの生成AI基盤を構築。RAG・Docker・認証・ログ管理・基本CI/CDに対応。※修正2回"
+    - name: プレミアム
+      price: 698000
+      days: 30
+      desc: null
+"1351667":
+  title: "ChatGPT・生成AIの導入コンサルティングと業務改善を支援します"
+  cover: media/packages/1351667.webp   # cover image from the Lancers package
+  video: media/packages/1351667.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 98000
+      days: 7
+      desc: "現状業務を分析し、ChatGPT・生成AIの導入可能性を診断。最適なAIツール選定と改善提案書を提供します。※修正1回"
+    - name: スタンダード
+      price: 298000
+      days: 14
+      desc: "業務分析からAI導入戦略・ツール選定・PoC計画まで対応。導入ロードマップと費用対効果の試算を提供します。※修正2回"
+    - name: プレミアム
+      price: 698000
+      days: 30
+      desc: "企業向けAI導入を総合支援。業務分析・導入戦略・PoC実施・運用ルール策定・社内研修まで対応します。※修正3回"
+"1351686":
+  title: "ChatGPT・LINE対応の高機能AIチャットボットを開発します"
+  cover: media/packages/1351686.webp   # cover image from the Lancers package
+  video: media/packages/1351686.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 98000
+      days: 7
+      desc: "ChatGPT APIを活用したシンプルなAIチャットボットを開発。基本的な対話機能・Web画面・初期設定に対応します。※修正1回"
+    - name: スタンダード
+      price: 298000
+      days: 14
+      desc: "ChatGPT・RAG対応のAIチャットボットを開発。社内FAQ検索やWeb・LINE連携、会話履歴管理に対応します。※修正2回"
+    - name: プレミアム
+      price: 698000
+      days: 30
+      desc: "高度なRAG・AIエージェント・外部API連携に対応。企業向け高機能AIチャットボットを設計・開発します。※修正3回"
+"1351705":
+  title: "iOS・Android対応の高品質なスマホアプリを開発します"
+  cover: media/packages/1351705.webp   # cover image from the Lancers package
+  video: media/packages/1351705.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 98000
+      days: 14
+      desc: "Flutter等で最大3画面のシンプルなスマホアプリを開発。基本UI・画面遷移・既存API連携1件に対応。※修正1回"
+    - name: スタンダード
+      price: 298000
+      days: 30
+      desc: "iOS・Android対応の最大8画面のアプリを開発。ログイン・データ管理・API連携・基本UI/UX設計に対応。※修正2回"
+    - name: プレミアム
+      price: 698000
+      days: 60
+      desc: "最大15画面の高機能アプリを開発。AI連携・認証・DB・外部API・管理画面・ストア公開支援に対応。※修正3回"
+"1351762":
+  title: "HTML/CSSで高品質なWebサイトをコーディングします"
+  cover: media/packages/1351762.webp   # cover image from the Lancers package
+  video: media/packages/1351762.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 48000
+      days: 5
+      desc: "最大3ページのHTML/CSSコーディング。Figmaデザイン対応・スマホ最適化・基本JavaScript・SEO設定に対応。※修正1回"
+    - name: スタンダード
+      price: 148000
+      days: 10
+      desc: "最大8ページの高品質コーディング。レスポンシブ対応・JavaScript最大3機能・アニメーション・SEO対策に対応。※修正2回"
+    - name: プレミアム
+      price: 348000
+      days: 21
+      desc: "最大15ページの高品質コーディング。JavaScript最大6機能・高度なアニメーション・表示速度改善・品質確認に対応。※修正3回"
+"1351769":
+  title: "システムの不具合調査・デバッグ・コードレビューを行います"
+  cover: media/packages/1351769.webp   # cover image from the Lancers package
+  video: media/packages/1351769.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 48000
+      days: 5
+      desc: "小規模な不具合調査・コードレビューに対応。最大1,000行の確認、軽微なバグ修正2件、基本テスト・簡易レポートを提供。"
+    - name: スタンダード
+      price: 148000
+      days: 10
+      desc: "Web・アプリの品質を総合検証。最大5,000行のコードレビュー、バグ修正5件、UI/UX・セキュリティ確認に対応。"
+    - name: プレミアム
+      price: 348000
+      days: 21
+      desc: "中規模システムの総合品質検証。最大15,000行のコードレビュー、バグ修正10件、詳細テスト・改善提案に対応。"
+"1319679":
+  site: false   # Lancers only: off the site, it doesn't fit the AI & Web message (you, 2026-11-12)
+  title: "Unity・Unreal Engineで高品質なゲームを開発します"
+  plans:
+    - name: ベーシック
+      price: 98000
+      days: 14
+      desc: "小規模な2D/3Dゲームのプロトタイプを開発。基本操作・1ステージ・シンプルなUI・動作確認に対応。修正1回。"
+    - name: スタンダード
+      price: 298000
+      days: 30
+      desc: "最大3ステージのゲームを開発。UI/UX・ゲームロジック・簡易AI・基本セーブ機能・テストに対応。修正2回。"
+    - name: プレミアム
+      price: 698000
+      days: 60
+      desc: "最大5ステージの高品質ゲームを開発。カスタムUI・AI/NPC・ゲームシステム・最適化・詳細テストに対応。修正3回。"
+"1319677":
+  title: "Web・システムのセキュリティ診断と対策を行います"
+  cover: media/packages/1319677.webp   # cover image from the Lancers package
+  video: media/packages/1319677.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 48000
+      days: 5
+      desc: "小規模Webサイトのセキュリティ基本診断。SSL・認証・アクセス権限・設定状況を確認し、改善レポートを提出します。"
+    - name: スタンダード
+      price: 148000
+      days: 14
+      desc: "Webサイト・システムのセキュリティを詳細確認。設定不備・認証・脆弱性リスクを調査し、軽微な修正と改善提案を行います。"
+    - name: プレミアム
+      price: 348000
+      days: 30
+      desc: "中規模システムの総合セキュリティ診断。Web・クラウド・認証・データ保護を確認し、改善支援と再確認まで対応します。"
+"1319794":
+  title: "Windows・Mac対応のデスクトップアプリを開発します"
+  cover: media/packages/1319794.webp   # cover image from the Lancers package
+  video: media/packages/1319794.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 48000
+      days: 7
+      desc: "小規模デスクトップツールを開発。最大2画面・基本UI・ファイル操作・簡易自動化・基本テストに対応。修正1回まで。"
+    - name: スタンダード
+      price: 198000
+      days: 21
+      desc: "最大6画面の業務アプリを開発。カスタムUI・データベース・API連携・自動処理・動作テストに対応。修正2回まで。"
+    - name: プレミアム
+      price: 498000
+      days: 45
+      desc: "最大12画面の高機能アプリを開発。AI連携・複数API・権限管理・UI/UX設計・最適化・詳細テストに対応。修正3回まで。"
+"1319682":
+  site: false   # Lancers only: its plans mention getting around bot protection (you, 2026-11-12)
+  title: "PythonでWebスクレイピングツールを開発します"
+  plans:
+    - name: ベーシック
+      price: 48000
+      days: 7
+      desc: "1サイト対応、静的ページ対応、CSV出力、簡易エラー処理"
+    - name: スタンダード
+      price: 118000
+      days: 14
+      desc: "1〜2サイト対応、ログイン処理対応、Playwright対応、定期実行設計、CSV/Excel出力、エラーハンドリング実装"
+    - name: プレミアム
+      price: 248000
+      days: 21
+      desc: "複数サイト対応、Bot対策回避設計、プロキシ対応、クラウドデプロイ（VPS/AWS）、DB保存設計、自動定期実行、1ヶ月サポート"
+"1319683":
+  title: "サーバー・クラウド環境の構築・移行・運用を行います"
+  cover: media/packages/1319683.webp   # cover image from the Lancers package
+  video: media/packages/1319683.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 48000
+      days: 5
+      desc: "小規模サーバー1台を構築。Linux初期設定・Webサーバー・SSL・基本セキュリティ・バックアップ設定に対応。修正1回まで。"
+    - name: スタンダード
+      price: 198000
+      days: 21
+      desc: "最大2台のサーバー構築・移行に対応。DB・DNS・SSL・Docker・セキュリティ・基本監視設定まで支援。修正2回まで。"
+    - name: プレミアム
+      price: 498000
+      days: 45
+      desc: "最大5台の高度なインフラを構築。クラウド連携・複数環境移行・監視・バックアップ・高速化・セキュリティ強化に対応。修正3回まで。"
+"1319674":
+  title: "IT・AI・システムの技術相談から導入まで支援します"
+  cover: media/packages/1319674.webp   # cover image from the Lancers package
+  video: media/packages/1319674.mp4    # its promo video (720p)
+  plans:
+    - name: ベーシック
+      price: 48000
+      days: 5
+      desc: "IT・AI・システムに関する技術相談を最大2時間実施。現状の課題を整理し、技術選定・改善方針・簡易レポートをご提供します。"
+    - name: スタンダード
+      price: 148000
+      days: 14
+      desc: "最大5時間の技術相談とシステム分析を実施。AI導入・クラウド活用・業務効率化の改善提案と導入計画をご提供します。"
+    - name: プレミアム
+      price: 348000
+      days: 30
+      desc: "最大10時間の相談・導入支援に対応。システム分析・AI活用・DX推進・技術選定・導入ロードマップを総合的に支援します。"
+"1319001":
+  site: false   # Lancers only: off the site, it doesn't fit the AI & Web message (you, 2026-11-12)
+  title: "Webカメラやライブストリーミングでリアルタイム顔交換を実現するシステムを開発します"
+  lancers_title: "Webカメラやライブストリーミングでリアルタイム顔交換を実現するシステムを開発ます"   # as written on Lancers (typo)
+  plans:
+    - name: ベーシック
+      price: 298000
+      days: 21
+      desc: "リアルタイム顔交換 入門、基本顔交換（Webカメラ→写真1枚）、OpenCV + dlib顔検出、最適用途: 個人配信テスト、VTuber練習"
+    - name: スタンダード
+      price: 880000
+      days: 45
+      desc: "商用配信対応、WebRTC配信、GFPGAN顔修復、処理速度：60ms/フレーム、最適用途: YouTube/Twitch配信、Zoomアバター"
+    - name: プレミアム
+      price: 1780000
+      days: 75
+      desc: "OBS仮想カメラ、ONNX Runtime GPU高速化、顔角度・表情完全同期、カスタムモデル学習対応、処理速度：30ms/フレーム"
+"1319015":
+  site: false   # Lancers only: off the site, it doesn't fit the AI & Web message (you, 2026-11-12)
+  title: "AIで最適なビジネスパートナーを自動マッチングします"
+  lancers_title: "AIで最適ビジネスパートナーを自動マッチング ます"   # as written on Lancers (typo)
+  plans:
+    - name: ベーシック
+      price: 198000
+      days: 14
+      desc: "基本UI/UXデザイン10画面、React + Node.jsコーディング、ユーザー登録・プロフィール機能、キーワード検索マッチング、ドキュメント納品"
+    - name: スタンダード
+      price: 398000
+      days: 21
+      desc: "AIアルゴリズム、機械学習スキルマッチング（95%精度）、LINE公式アカウント連携、Kintoneデータ連携、管理画面開発、保守マニュアル完備"
+    - name: プレミアム
+      price: 698000
+      days: 30
+      desc: "高度カスタマイズ、成約率最適化アルゴリズム、AWS自動スケーリング実装、ダッシュボード解析機能、商用運用・大規模ユーザー対応完備"

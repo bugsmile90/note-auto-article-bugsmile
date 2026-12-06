@@ -1,0 +1,141 @@
+# SECOND NOTE ACCOUNT (set up 2026-12-07): a copy of bugsmile90/note-auto (which posts to
+# note.com/rosy_condor7168) that posts to another note account: profile.yml platforms.note and
+# the NOTE_SESSION secret. Same author and topics; the writer skips every title the other
+# account already has (autopilot/other-account.json). This repo only writes articles and posts
+# them to note (one a morning). Qiita, Bluesky and the site are off; Zenn is not connected.
+#
+# The automatic writer (scripts/autowrite.mjs, run every morning by .github/workflows/write.yml).
+# For every morning (09:00 Japan time) it picks a topic, researches it, writes the article,
+# checks it (validate, textlint and the Claude fact-check, with up to two rounds of fixes) and
+# writes its Qiita and note versions, which the Publish workflow posts that morning. Every few
+# days (zenn.every_days, Zenn's posting limit) the article itself also goes to Zenn.
+#
+# Zenn's terms count posting machine-generated text as spam and Zenn can freeze accounts;
+# Qiita asks you to check AI-written content before posting. `mode: auto` publishes without
+# your review (your choice, 2026-11-09). `mode: review` opens a pull request instead: merge it
+# to publish. To stop, set enabled: false.
+enabled: true
+mode: auto            # auto | review
+days_ahead: 2         # keep this many mornings filled (today's 09:00 counts until 08:00)
+max_per_run: 2        # at most this many articles per run
+
+# Cost (2026-11-10: on Claude Opus 5.5 at high effort an article cost $2.60–10, plus its web
+# searches). Prices per million tokens in/out: Opus 5.5 $4/$20, Sonnet 5.5 $2/$10; each web
+# search $0.01. Every run's cost (searches included) is in autopilot/history.json and qiita.json.
+claude:
+  model: claude-sonnet-5-5  # claude-opus-5-5 writes a little better at about twice the price
+  effort: medium            # low | medium | high (more thinking, more output tokens, more cost)
+  fix_rounds: 2             # rounds of fixes after the checks (each one is a full fact-check)
+  budget_usd_per_day: 1.5   # no new article (Zenn, Qiita or note) is started once today's runs
+                            # have spent this much; the rest is written on the next run (articles
+                            # are written a day ahead, so a wait still makes the morning). $1.5
+                            # since 2026-11-18 (an article, its Qiita and its note version every
+                            # day: about $1–1.4); $1 before.
+note: auto            # auto: publish each article on note too, at note_time (needs the
+                      # NOTE_SESSION secret) | draft: save it as a note draft for you | off: none
+note_time: "09:00"    # when note gets the morning's article (Japan time). Since 2026-11-22: among
+                      # popular note posts, ones published 12:00–14:00 had the most likes (median
+                      # 270, against 216 for 09:00–11:00). The clock Worker starts a Publish run
+                      # at 11:50 (it waits until 12:00) and 12:20. Zenn, Qiita and Bluesky stay at
+                      # 09:00; Bluesky announces a morning that isn't on Zenn once note has it.
+note_magazine: ""   # every note post this tool makes goes into the
+                      # magazine with this name (or key, m…), past ones too. note has no way for
+                      # this tool to create one: make it once on note with exactly this name
+                      # (until then, posts go out without a magazine). Empty: no magazine.
+note_version: true    # true (since 2026-11-18): the writer also writes a separate note article
+                      # for each morning, for note's readers (mostly non-engineers: plain words, a
+                      # first-person story, takeaways anyone can use), on the morning article's
+                      # topic, checked like the others (note-src/<slug>.md); it goes to note in
+                      # place of the article's copy. About $0.3 more per article. If it isn't
+                      # ready or fails its checks, note gets the article's copy | false: the copy.
+qiita: off            # daily: the writer also writes a separate Qiita article for each morning
+                      # (engineer-facing, working code, no links to your site, Lancers, Zenn or
+                      # note, little text shared with the Zenn article) and the Publish job posts
+                      # it at 09:00: at most one new Qiita article a day, and none while
+                      # qiita/PAUSED exists (written when Qiita hides or refuses a post; delete it
+                      # to resume) | auto: copy each Zenn article to Qiita (Qiita hid the first
+                      # copy on 2026-11-09) | manual: only what you put in public/ | off: nothing.
+bluesky: off          # auto: announce each new article on Bluesky (title, opening, your service
+                      # page, a link card to Zenn, or to the note post when it isn't on Zenn) |
+                      # off: no Bluesky posts. Needs platforms.bluesky in profile.yml and the
+                      # BLUESKY_APP_PASSWORD secret.
+
+# Zenn limits how many articles each account may post (its Deploys page: 「投稿数の上限に達した
+# ためデプロイされませんでした」; counted over about the last 24 hours, scheduled ones included,
+# and the cap moves with your recent pace; Zenn publishes no numbers and doesn't retry a refused
+# article). Yours were accepted 48, 71 and 92 hours after the previous kept upload and refused at
+# 24–50 and, on 2026-11-19, at 68, so since 2026-11-21 Zenn gets an article about every 4 days
+# (every 3 from 11-18) while note and Qiita get one every morning. An article Zenn refuses anyway
+# moves to off-zenn/ on the next run (its note and Qiita posts still go out; Bluesky links the
+# note post). The three Zenn refused on 2026-11-12/14/15 (and again on 11-18) are in off-zenn/
+# too, and stay on note and Qiita only (your choice).
+zenn:
+  every_days: 7           # an article goes to Zenn when the last one the writer sent there (and
+                          # Zenn kept) is at least this many days old, less 6 hours (4: 90 h);
+                          # the other mornings' articles go to note and Qiita only (off-zenn/).
+                          # 1: every article goes to Zenn.
+  requeue_missing: false  # false: an article Zenn refused moves to off-zenn/ (above) | true: an
+                          # article Zenn never took (page still 404 an hour after its
+                          # morning) gets the next open morning instead of a new article, one per
+                          # run. Zenn imports a file only when it changes, so the moved date sends
+                          # it again. If Zenn still doesn't take it, the run fails and it's left
+                          # alone. Pages that are 403 (Zenn holds them) are never touched.
+
+# What to write about. The writer rotates through these by weight, so roughly 3 in 11 posts are
+# stories from your own projects, 3 in 11 about small-business problems, 3 in 11 about AI and
+# software work and 2 in 11 about recent technology news. Each morning's topic goes out on Qiita
+# (engineers, with code) and note (general readers, in note's style; note_version above), and
+# every few days on Zenn too (the article as written, for the pillar's audience), so no
+# audience is left out.
+pillars:
+  - id: case-story
+    weight: 3
+    label: 案件の実録（自分の現場で起きた問題と、その解決）
+    audience: engineer
+    brief: >-
+      One of the author's real projects (cases), told as a first-hand story: the problem as it
+      looked at the start, what was considered and chosen and why, the result with the case's
+      exact numbers, and what someone facing the same problem should do first. Name the case in
+      `cases`. Only the case's facts count as experience: explain general technique as general
+      technique (with sources) or as a plainly hypothetical 「たとえば」 example, and never add
+      details the case doesn't give. Real numbers, real decisions and a clear lesson are what
+      readers like most, engineers and non-engineers alike.
+  - id: sme
+    weight: 3
+    label: 中小企業が抱える技術課題と、その解決策
+    audience: buyer
+    brief: >-
+      Owners and staff of small and medium-sized Japanese companies (5–300 people) with a
+      concrete problem software or AI can solve: manual data entry and Excel, inquiries,
+      old websites, systems nobody maintains, security worries, choosing a vendor, judging an
+      estimate. Explain the problem in their words, what the options are and what they cost
+      in time and money (only figures you can source), how to start small, and what to ask a
+      developer. No jargon without a one-line explanation.
+  - id: ai-software
+    weight: 3
+    label: AI・ソフトウェア開発の実践
+    audience: engineer
+    brief: >-
+      Engineers and technical staff: hands-on, accurate pieces about building with
+      generative AI (RAG, agents, LLM APIs, evaluation), web systems, WordPress/Shopify,
+      cloud, security and maintenance. Show real code or configuration, explain trade-offs and
+      failure modes, and say what you would do in production. Use current versions and APIs,
+      checked against official documentation.
+  - id: news
+    weight: 2
+    label: 最新技術ニュースの解説
+    audience: buyer
+    brief: >-
+      One significant development from the last 14 days in AI or software (a release, an
+      official announcement, a regulation, a major security incident), found with web search
+      and taken from the primary source. Say what happened, what it means for small and
+      medium-sized companies or their developers, and what to do (or not do) now. No rumours
+      or leaks; dates and names exactly as the primary source gives them.
+
+# Never write about these.
+avoid:
+  - 特定の企業・製品・個人を名指しで批判すること
+  - 医療・法律・税務・投資について個別の判断を示すこと
+  - 未発表の情報、噂、リーク
+  - ランサーズ以外の外部との契約や連絡を促すこと（ご相談はすべてランサーズ経由）
+  - 実在しない事例・顧客・数字・引用を作ること

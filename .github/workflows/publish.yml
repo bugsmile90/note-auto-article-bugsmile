@@ -1,0 +1,80 @@
+# Posts the morning's article to note at 09:00 JST (note-only setup).
+# scripts/crosspost.mjs makes the note copy of each article that's due (from note-src/ when the
+# writer's note version passed its checks), and scripts/note-draft.mjs puts it on note, signed in
+# with the NOTE_SESSION secret (your _note_session_v5 cookie). autopilot.yml `note: auto`
+# publishes; `note: draft` only leaves drafts on note for you to publish.
+name: Publish articles
+
+on:
+  push:
+    branches: [main]
+  # GitHub starts scheduled runs late or drops some, so there are several tries. The first one
+  # to start before 09:00 waits until 09:00 and posts; the others find nothing left to do.
+  schedule:
+    - cron: "47 19 * * *" # 04:47 JST
+    - cron: "47 20 * * *" # 05:47 JST
+    - cron: "47 21 * * *" # 06:47 JST
+    - cron: "47 22 * * *" # 07:47 JST
+    - cron: "37 23 * * *" # 08:37 JST
+    - cron: "7 1 * * *"   # 10:07 JST: fallback if the morning runs were dropped
+  workflow_dispatch:
+    inputs:
+      at:
+        description: "Wait until this time (JST, HH:MM) before posting. Empty: post now."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish_note:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      NOTE_SESSION: ${{ secrets.NOTE_SESSION }}
+    steps:
+      # The branch's latest commit: a run that waited behind this morning's post must see the
+      # note ids it recorded, or it would post again.
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Make the note copies of the articles that are due
+        env:
+          AT: ${{ github.event_name == 'schedule' && '09:00' || inputs.at }}
+        run: |
+          if [[ "$AT" =~ ^[0-2][0-9]:[0-5][0-9]$ ]]; then node scripts/crosspost.mjs --at "$AT"; else node scripts/crosspost.mjs; fi
+
+      - name: Note that note is not connected yet
+        if: env.NOTE_SESSION == ''
+        run: echo "::notice::NOTE_SESSION secret is not set, so nothing was posted to note."
+
+      - name: Post to note
+        if: env.NOTE_SESSION != ''
+        run: node scripts/note-draft.mjs
+
+      # Record each note post's id and link so the next run never posts twice.
+      - name: Commit post records
+        if: always() && env.NOTE_SESSION != ''
+        run: |
+          if [ -n "$(git status --porcelain -- notes)" ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add notes
+            git commit -m "Record posts"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
