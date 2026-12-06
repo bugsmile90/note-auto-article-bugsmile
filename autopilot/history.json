@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "date": "2026-12-07 09:00",
+    "pillar": "sme",
+    "written_at": "2026-12-06T17:00:47.041Z",
+    "zenn": true,
+    "slug": "estimate-questions-before-ordering",
+    "title": "「見積もりが高い」と感じたら、金額の前に発注先へ聞きたい5つのこと",
+    "service": "system",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "articles/estimate-questions-before-ordering.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 8598,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 69886,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.26
+  },
+  {
+    "date": "2026-12-08 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-12-06T17:00:47.041Z",
+    "zenn": false,
+    "slug": "rag-citation-existence-check-ci",
+    "title": "RAGの「根拠なし回答」をCIで止める：参照元の存在チェックを30行のPythonで入れる",
+    "service": "ai-chatbot",
+    "status": "failed",
+    "problems": [
+      "fact-check (technical, contradicted): 「# verify() の for ループ内、quote_mismatch の判定の前に追加」 — 追加するelifは、quote_mismatchの判定(elif not quote or ...)の前に置くと、空のquoteはmismatchでなくtoo_shortになる。ただ現行のelifの流れでは、短い引用がmismatchより先にtoo_shortで判定され、本文に実在しない短い引用もtoo_short扱いになる。位置の説明と挙動が曖昧。 Fix: 「quote_mismatch の判定の後ろにelifで追加(実在確認後に長さを見る)」のように順序と意図を明記する。"
+    ],
+    "file": "off-zenn/rag-citation-existence-check-ci.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 20388,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 108083,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.47
+  }
+]
