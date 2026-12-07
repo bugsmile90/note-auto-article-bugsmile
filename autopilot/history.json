@@ -42,5 +42,60 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.47
+  },
+  {
+    "date": "2026-12-07 09:00",
+    "slug": "estimate-questions-before-ordering",
+    "title": "「見積もりが高い」と感じたら、金額の前に発注先へ聞きたい5つのこと",
+    "file": "off-zenn/estimate-questions-before-ordering.md",
+    "written_at": "2026-12-07T01:12:49.362Z",
+    "status": "zenn refused",
+    "cost_usd": 0
+  },
+  {
+    "date": "2026-12-08 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-12-07T01:12:49.362Z",
+    "zenn": false,
+    "slug": "rag-metadata-prefilter-design",
+    "title": "RAGのチャンクにメタデータを持たせて権限・鮮度で絞る：検索前フィルタの設計と落とし穴",
+    "service": "ai-chatbot",
+    "status": "failed",
+    "problems": [
+      "validate: statistics (10%) but no source links: link the survey or study"
+    ],
+    "file": "off-zenn/rag-metadata-prefilter-design.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 46,
+      "output_tokens": 22103,
+      "cache_read_input_tokens": 122327,
+      "cache_creation_input_tokens": 116577,
+      "web_search_requests": 2
+    },
+    "cost_usd": 0.56
+  },
+  {
+    "date": "2026-12-09 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-12-07T01:12:49.362Z",
+    "zenn": false,
+    "slug": "rag-japanese-hybrid-search-failures",
+    "title": "RAGに全文検索を足す前に：日本語の語順・表記ゆれでベクトル検索が外す3パターンと対処",
+    "service": "ai-chatbot",
+    "status": "failed",
+    "problems": [
+      "fact-check (self_claim, unsupported): 「私も最初は60のまま使い、評価結果を見て動かします。」 — RRFの定数を最初は60のままにしていたという過去の実践は、プロフィールに記載がありません。 Fix: 私なら最初は60のまま使い、評価結果を見て動かします。"
+    ],
+    "file": "off-zenn/rag-japanese-hybrid-search-failures.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 38,
+      "output_tokens": 31585,
+      "cache_read_input_tokens": 62453,
+      "cache_creation_input_tokens": 120770,
+      "web_search_requests": 3
+    },
+    "cost_usd": 0.66
   }
 ]
