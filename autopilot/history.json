@@ -97,5 +97,50 @@
       "web_search_requests": 3
     },
     "cost_usd": 0.66
+  },
+  {
+    "date": "2026-12-09 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-12-08T06:27:34.213Z",
+    "zenn": false,
+    "slug": "rag-failure-stage-diagnosis-python",
+    "title": "RAGの「検索→再ランキング→生成」を評価用質問で切り分ける：どこで外れたかをPythonで特定する",
+    "service": "ai-chatbot",
+    "status": "failed",
+    "problems": [
+      "textlint (line 202): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 2\n",
+      "textlint (line 202): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます\"\nTotal:\nである  : 0\nですます: 2\n"
+    ],
+    "file": "off-zenn/rag-failure-stage-diagnosis-python.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 16696,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 107062,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.43
+  },
+  {
+    "date": "2026-12-10 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-12-08T06:27:34.213Z",
+    "zenn": true,
+    "slug": "rag-reranker-decision-evaluation",
+    "title": "RAGの「リランカー」は本当に要るか：評価用質問で効果とレイテンシを測って決める",
+    "service": "ai-chatbot",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/rag-reranker-decision-evaluation.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 15216,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 80295,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.35
   }
 ]

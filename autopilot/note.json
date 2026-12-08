@@ -16,5 +16,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.2
+  },
+  {
+    "date": "2026-12-10 09:00",
+    "zenn": "articles/rag-reranker-decision-evaluation.md",
+    "written_at": "2026-12-08T06:27:34.213Z",
+    "title": "AIに社内文書を探させる前に。「部品を足す前に測る」ための質問リストの作り方",
+    "file": "note-src/rag-reranker-decision-evaluation.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 7311,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 56218,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.21
   }
 ]
