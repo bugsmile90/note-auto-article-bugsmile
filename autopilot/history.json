@@ -142,5 +142,26 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.35
+  },
+  {
+    "date": "2026-12-09 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-08T06:46:23.336Z",
+    "zenn": false,
+    "slug": "ppc-uk-supplementary-rules-comment",
+    "title": "英国から個人データを受け取る会社へ：個人情報保護委員会が補完的ルール案の意見募集（12/2）",
+    "service": "ai-infra",
+    "status": "scheduled",
+    "fact_check_warnings": 5,
+    "file": "off-zenn/ppc-uk-supplementary-rules-comment.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 54,
+      "output_tokens": 14277,
+      "cache_read_input_tokens": 322141,
+      "cache_creation_input_tokens": 91424,
+      "web_search_requests": 11
+    },
+    "cost_usd": 0.55
   }
 ]
