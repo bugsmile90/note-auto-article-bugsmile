@@ -1,5 +1,6 @@
 # Writes the next articles on its own (scripts/autowrite.mjs; settings in autopilot.yml).
-# Every morning (GitHub's schedule below; it starts runs late or drops some, so there are three
+# Every morning (started at 04:50 JST by the crontab on your computer; GitHub's schedule below is
+# a fallback, since it starts runs late or drops some: there are three
 # tries and a later one only does what's still open, within the day's budget; the Cloudflare
 # clock Worker of note-auto does not start this repo), and whenever autopilot.yml changes, it
 # fills the open mornings:

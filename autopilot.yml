@@ -105,11 +105,14 @@ pillars:
     label: AI・ソフトウェア開発の実践
     audience: engineer
     brief: >-
-      Engineers and technical staff: hands-on, accurate pieces about building with
-      generative AI (RAG, agents, LLM APIs, evaluation), web systems, WordPress/Shopify,
-      cloud, security and maintenance. Show real code or configuration, explain trade-offs and
-      failure modes, and say what you would do in production. Use current versions and APIs,
-      checked against official documentation.
+      Engineers and technical staff: accurate, practical pieces about building with generative
+      AI (agents, LLM APIs, prompts, AI in day-to-day development), web systems,
+      WordPress/Shopify, cloud, security and maintenance. Explain trade-offs and failure modes
+      and say what you would do in production. Prefer decisions, checklists and short
+      configuration over long code: at most one short code example (under 20 lines), and only
+      when it's needed. Use current versions and APIs, checked against official documentation.
+      Pick a different area each time (since 2026-12-09: no RAG for now; the last five AI
+      articles were RAG, and four RAG code articles failed the fact-check).
   - id: news
     weight: 2
     label: 最新技術ニュースの解説
@@ -128,4 +131,5 @@ avoid:
   - 未発表の情報、噂、リーク
   - ランサーズ以外の外部との契約や連絡を促すこと（ご相談はすべてランサーズ経由）
   - 実在しない事例・顧客・数字・引用を作ること
+  - RAG（検索拡張生成）を主題にした記事（2026-12-09から当面。直近がRAGに偏り、コード付きのRAG記事が事実確認で続けて不合格になったため）
   - 著者の案件（cases）を主題にした実録・体験談や、案件の数字（「約70%短縮」など）を前面に出したタイトル（案件は本文で根拠として短く触れる程度まで。実録はnote.com/shanaiaiの担当）
