@@ -193,5 +193,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.28
+  },
+  {
+    "date": "2026-12-11 09:00",
+    "slug": "request-brief-for-developers",
+    "title": "開発者への依頼文は「困りごと」から書く：初回相談で伝えたい6項目と添付資料",
+    "file": "off-zenn/request-brief-for-developers.md",
+    "written_at": "2026-12-09T04:07:14.829Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
