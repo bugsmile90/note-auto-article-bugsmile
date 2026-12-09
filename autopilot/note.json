@@ -34,5 +34,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.21
+  },
+  {
+    "date": "2026-12-11 09:00",
+    "zenn": "articles/request-brief-for-developers.md",
+    "written_at": "2026-12-09T00:39:19.974Z",
+    "title": "【保存版】開発会社に相談する前に。仕様書なしで書ける6項目の依頼メモ",
+    "file": "note-src/request-brief-for-developers.md",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 8,
+      "output_tokens": 3352,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 30696,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.11
   }
 ]
