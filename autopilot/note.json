@@ -70,5 +70,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.2
+  },
+  {
+    "date": "2026-12-13 09:00",
+    "zenn": "articles/microsoft-december-2026-patch-zero-day-check.md",
+    "written_at": "2026-12-11T09:44:59.321Z",
+    "title": "【コピペOK】Windowsの「ゼロデイ」報道で慌てないために、保守担当へ送る4つの質問",
+    "file": "note-src/microsoft-december-2026-patch-zero-day-check.md",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 24,
+      "output_tokens": 9775,
+      "cache_read_input_tokens": 60374,
+      "cache_creation_input_tokens": 59271,
+      "web_search_requests": 2
+    },
+    "cost_usd": 0.28
   }
 ]

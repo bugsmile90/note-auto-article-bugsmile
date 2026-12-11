@@ -232,5 +232,26 @@
     "written_at": "2026-12-10T09:36:40.986Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-13 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-11T09:44:59.321Z",
+    "zenn": true,
+    "slug": "microsoft-december-2026-patch-zero-day-check",
+    "title": "Microsoft 12月8日の月例更新：公開済みの脆弱性2件（悪用確認済みは別に2件）と発注先への4つの質問",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 3,
+    "file": "articles/microsoft-december-2026-patch-zero-day-check.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 76,
+      "output_tokens": 22198,
+      "cache_read_input_tokens": 366950,
+      "cache_creation_input_tokens": 119220,
+      "web_search_requests": 15
+    },
+    "cost_usd": 0.74
   }
 ]
