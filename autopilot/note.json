@@ -109,5 +109,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.3
+  },
+  {
+    "date": "2026-12-14 09:00",
+    "zenn": "articles/small-start-prototype-before-development.md",
+    "written_at": "2026-12-12T10:33:08.909Z",
+    "title": "【保存版】AI導入で後悔しない「2週間のお試し」の決め方と、開発者への8つの質問",
+    "file": "note-src/small-start-prototype-before-development.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 6631,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 54855,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.2
   }
 ]
