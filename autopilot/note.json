@@ -88,5 +88,26 @@
       "web_search_requests": 2
     },
     "cost_usd": 0.28
+  },
+  {
+    "date": "2026-12-14 09:00",
+    "zenn": "articles/small-start-prototype-before-development.md",
+    "written_at": "2026-12-12T10:08:13.714Z",
+    "title": "【保存版】AI導入で後悔しないために、発注前に決める3つと開発者への質問8つ",
+    "file": "note-src/small-start-prototype-before-development.md",
+    "status": "failed",
+    "problems": [
+      "fact-check (self_claim, unsupported): 「「AIを入れたいけれど、何から頼めばいいかわからない」。そんなご相談をよくいただきます。」 — プロフィールには、この種の相談を頻繁に受けているという記載がありません。 Fix: 「こうしたご相談が寄せられたら、私ならまず小さなお試しを勧めます」のように言い換えてください。",
+      "fact-check (self_claim, unsupported): 「私は「生成AI導入コンサルティング・技術相談」をお仕事としてお受けしています。」 — プロフィールにこのサービスの記載はありません。ただ、AI関連の案件経験や資格はあり、本人のサービス案内ページへのリンクもあります。 Fix: プロフィールにサービス内容を追記して整合させてください。"
+    ],
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 24,
+      "output_tokens": 9936,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 78304,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.3
   }
 ]
