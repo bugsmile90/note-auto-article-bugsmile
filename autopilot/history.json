@@ -292,5 +292,26 @@
     "written_at": "2026-12-12T19:50:20.706Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-15 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-12-13T07:58:29.998Z",
+    "zenn": true,
+    "slug": "wordpress-llm-api-async-design",
+    "title": "既存WordPressにLLM APIを足すなら、同期呼び出しはやめてジョブ化する：私が先に決める5つの設計",
+    "service": "ai-apps",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/wordpress-llm-api-async-design.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 26,
+      "output_tokens": 20795,
+      "cache_read_input_tokens": 27129,
+      "cache_creation_input_tokens": 83273,
+      "web_search_requests": 4
+    },
+    "cost_usd": 0.46
   }
 ]
