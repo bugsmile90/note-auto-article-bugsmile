@@ -313,5 +313,14 @@
       "web_search_requests": 4
     },
     "cost_usd": 0.46
+  },
+  {
+    "date": "2026-12-15 09:00",
+    "slug": "wordpress-llm-api-async-design",
+    "title": "既存WordPressにLLM APIを足すなら、同期呼び出しはやめてジョブ化する：私が先に決める5つの設計",
+    "file": "off-zenn/wordpress-llm-api-async-design.md",
+    "written_at": "2026-12-13T09:07:10.898Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
