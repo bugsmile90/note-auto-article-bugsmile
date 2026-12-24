@@ -376,5 +376,35 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.29
+  },
+  {
+    "date": "2026-12-26 09:00",
+    "slug": "contact-form-check-before-new-year",
+    "title": "ホームページの「問い合わせフォーム」放置はやめよう：年末に発注先へ確認したい4つのこと",
+    "file": "off-zenn/contact-form-check-before-new-year.md",
+    "written_at": "2026-12-24T19:50:27.896Z",
+    "status": "zenn refused",
+    "cost_usd": 0
+  },
+  {
+    "date": "2026-12-25 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-12-24T19:50:27.896Z",
+    "zenn": true,
+    "slug": "dpop-bearer-token-decision-criteria",
+    "title": "Bearerトークン漏えい対策にDPoPは要るか：導入前に私が確認する5つの判断基準",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/dpop-bearer-token-decision-criteria.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 15405,
+      "cache_read_input_tokens": 60890,
+      "cache_creation_input_tokens": 80241,
+      "web_search_requests": 2
+    },
+    "cost_usd": 0.39
   }
 ]
