@@ -406,5 +406,35 @@
       "web_search_requests": 2
     },
     "cost_usd": 0.39
+  },
+  {
+    "date": "2026-12-25 09:00",
+    "slug": "dpop-bearer-token-decision-criteria",
+    "title": "Bearerトークン漏えい対策にDPoPは要るか：導入前に私が確認する5つの判断基準",
+    "file": "off-zenn/dpop-bearer-token-decision-criteria.md",
+    "written_at": "2026-12-24T23:27:56.610Z",
+    "status": "zenn refused",
+    "cost_usd": 0
+  },
+  {
+    "date": "2026-12-27 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-24T23:27:56.610Z",
+    "zenn": true,
+    "slug": "ipa-nemesiis-iis-vulnerability-check",
+    "title": "IISの脆弱性「NemesIIS」をIPAが再度周知：年末前に発注先へ確認する4つのこと",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 5,
+    "file": "articles/ipa-nemesiis-iis-vulnerability-check.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 52,
+      "output_tokens": 15238,
+      "cache_read_input_tokens": 275579,
+      "cache_creation_input_tokens": 95147,
+      "web_search_requests": 17
+    },
+    "cost_usd": 0.62
   }
 ]
