@@ -322,5 +322,59 @@
     "written_at": "2026-12-13T09:07:10.898Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-25 09:00",
+    "pillar": "sme",
+    "written_at": "2026-12-24T03:13:12.892Z",
+    "zenn": false,
+    "slug": "year-end-holiday-system-checklist",
+    "title": "年末年始の休み前に、発注先へ確認したい5つのこと：サイト・業務システムが止まった時に慌てないために",
+    "service": "quality",
+    "status": "failed",
+    "problems": [
+      "textlint (line 159): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 0\nですます: 10\n",
+      "textlint (line 166): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 10\n",
+      "textlint (line 167): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 10\n",
+      "textlint (line 168): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 10\n",
+      "textlint (line 169): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 10\n",
+      "textlint (line 170): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 10\n",
+      "textlint (line 176): 文末が\"。\"で終わっていません。\n理由: 句点は文の境界を明確にし、読み手の理解を助けます\n修正: 適切な文末表現で文を完結させ、句点を追加してください\n例: 「〜です。」「〜ます。」「〜でした。」など",
+      "textlint (line 182): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 10\n",
+      "textlint (line 183): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 10\n",
+      "textlint (line 184): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 10\n",
+      "textlint (line 185): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 0\nですます: 10\n"
+    ],
+    "file": "off-zenn/year-end-holiday-system-checklist.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 30,
+      "output_tokens": 17060,
+      "cache_read_input_tokens": 20795,
+      "cache_creation_input_tokens": 102633,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.43
+  },
+  {
+    "date": "2026-12-26 09:00",
+    "pillar": "sme",
+    "written_at": "2026-12-24T03:13:12.892Z",
+    "zenn": true,
+    "slug": "contact-form-check-before-new-year",
+    "title": "ホームページの「問い合わせフォーム」放置はやめよう：年末に発注先へ確認したい4つのこと",
+    "service": "wordpress",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "articles/contact-form-check-before-new-year.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 10339,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 73573,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.29
   }
 ]
