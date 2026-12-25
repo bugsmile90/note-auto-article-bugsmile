@@ -436,5 +436,14 @@
       "web_search_requests": 17
     },
     "cost_usd": 0.62
+  },
+  {
+    "date": "2026-12-27 09:00",
+    "slug": "ipa-nemesiis-iis-vulnerability-check",
+    "title": "IISの脆弱性「NemesIIS」をIPAが再度周知：年末前に発注先へ確認する4つのこと",
+    "file": "off-zenn/ipa-nemesiis-iis-vulnerability-check.md",
+    "written_at": "2026-12-25T01:20:06.657Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
