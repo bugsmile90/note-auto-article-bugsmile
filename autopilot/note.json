@@ -199,5 +199,23 @@
       "web_search_requests": 17
     },
     "cost_usd": 0.51
+  },
+  {
+    "date": "2026-12-28 09:00",
+    "zenn": "articles/account-inventory-year-end-sme.md",
+    "written_at": "2026-12-25T23:27:02.707Z",
+    "title": "【保存版】年末に5分で。退職者のアカウントが残っていないかの確認と、発注先への頼み方",
+    "file": "note-src/account-inventory-year-end-sme.md",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 24,
+      "output_tokens": 11489,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 81378,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.32
   }
 ]

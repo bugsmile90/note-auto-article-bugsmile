@@ -445,5 +445,26 @@
     "written_at": "2026-12-25T01:20:06.657Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-28 09:00",
+    "pillar": "sme",
+    "written_at": "2026-12-25T23:27:02.707Z",
+    "zenn": true,
+    "slug": "account-inventory-year-end-sme",
+    "title": "退職者のアカウントが残っていませんか？年末に5分で確認する棚卸しと、発注先への頼み方",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "articles/account-inventory-year-end-sme.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 28,
+      "output_tokens": 18151,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 100997,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.43
   }
 ]
