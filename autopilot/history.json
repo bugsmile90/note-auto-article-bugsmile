@@ -475,5 +475,26 @@
     "written_at": "2026-12-26T01:11:00.051Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-29 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-12-26T23:40:43.218Z",
+    "zenn": true,
+    "slug": "llm-output-schema-validation-fallback",
+    "title": "LLMの出力を業務処理に直接渡すのはやめる：スキーマ検証と失敗時の3段構えを私ならこう置く",
+    "service": "ai-apps",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "file": "articles/llm-output-schema-validation-fallback.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 30,
+      "output_tokens": 14818,
+      "cache_read_input_tokens": 60096,
+      "cache_creation_input_tokens": 80746,
+      "web_search_requests": 2
+    },
+    "cost_usd": 0.38
   }
 ]

@@ -217,5 +217,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.32
+  },
+  {
+    "date": "2026-12-29 09:00",
+    "zenn": "articles/llm-output-schema-validation-fallback.md",
+    "written_at": "2026-12-26T23:40:43.218Z",
+    "title": "【保存版】AIの出力を業務にそのまま流す前に確認したい7つの質問",
+    "file": "note-src/llm-output-schema-validation-fallback.md",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 7106,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 56827,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.21
   }
 ]
