@@ -466,5 +466,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.43
+  },
+  {
+    "date": "2026-12-28 09:00",
+    "slug": "account-inventory-year-end-sme",
+    "title": "退職者のアカウントが残っていませんか？年末に5分で確認する棚卸しと、発注先への頼み方",
+    "file": "off-zenn/account-inventory-year-end-sme.md",
+    "written_at": "2026-12-26T01:11:00.051Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
