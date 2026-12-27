@@ -496,5 +496,14 @@
       "web_search_requests": 2
     },
     "cost_usd": 0.38
+  },
+  {
+    "date": "2026-12-29 09:00",
+    "slug": "llm-output-schema-validation-fallback",
+    "title": "LLMの出力を業務処理に直接渡すのはやめる：スキーマ検証と失敗時の3段構えを私ならこう置く",
+    "file": "off-zenn/llm-output-schema-validation-fallback.md",
+    "written_at": "2026-12-27T00:46:59.319Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
