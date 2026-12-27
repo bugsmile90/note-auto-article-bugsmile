@@ -505,5 +505,30 @@
     "written_at": "2026-12-27T00:46:59.319Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2026-12-30 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-27T23:56:04.305Z",
+    "zenn": false,
+    "slug": "adobe-acrobat-reader-ipa-alert-checklist",
+    "title": "Adobe AcrobatとReaderの脆弱性、IPAが注意喚起：年内に社内PCで確認したい4つのこと",
+    "service": "quality",
+    "status": "failed",
+    "problems": [
+      "textlint (line 99): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"です。\"\nTotal:\nである  : 1\nですます: 2\n",
+      "textlint (line 99): 箇条書き: \"である\"調 でなければなりません\n=> \"である\"調 であるべき箇所に、次の \"ですます\"調 の箇所があります: \"ます。\"\nTotal:\nである  : 1\nですます: 2\n",
+      "textlint (line 106): 文末が\"。\"で終わっていません。\n理由: 句点は文の境界を明確にし、読み手の理解を助けます\n修正: 適切な文末表現で文を完結させ、句点を追加してください\n例: 「〜です。」「〜ます。」「〜でした。」など"
+    ],
+    "file": "off-zenn/adobe-acrobat-reader-ipa-alert-checklist.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 66,
+      "output_tokens": 17817,
+      "cache_read_input_tokens": 298768,
+      "cache_creation_input_tokens": 113892,
+      "web_search_requests": 12
+    },
+    "cost_usd": 0.64
   }
 ]
