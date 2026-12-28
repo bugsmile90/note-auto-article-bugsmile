@@ -235,5 +235,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.21
+  },
+  {
+    "date": "2026-12-30 09:00",
+    "zenn": "articles/year-end-security-notice-nco-ipa.md",
+    "written_at": "2026-12-28T01:05:00.497Z",
+    "title": "【コピペOK】年末年始の休み明け、外注先に頼んでおきたい3つの報告",
+    "file": "note-src/year-end-security-notice-nco-ipa.md",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 10990,
+      "cache_read_input_tokens": 89198,
+      "cache_creation_input_tokens": 88214,
+      "web_search_requests": 3
+    },
+    "cost_usd": 0.38
   }
 ]

@@ -530,5 +530,26 @@
       "web_search_requests": 12
     },
     "cost_usd": 0.64
+  },
+  {
+    "date": "2026-12-30 09:00",
+    "pillar": "news",
+    "written_at": "2026-12-28T01:05:00.497Z",
+    "zenn": true,
+    "slug": "year-end-security-notice-nco-ipa",
+    "title": "NCOとIPAが年末年始の注意喚起（12/18）：休み明けに発注先から受け取りたい報告",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "articles/year-end-security-notice-nco-ipa.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 54,
+      "output_tokens": 13581,
+      "cache_read_input_tokens": 287626,
+      "cache_creation_input_tokens": 92578,
+      "web_search_requests": 12
+    },
+    "cost_usd": 0.54
   }
 ]
