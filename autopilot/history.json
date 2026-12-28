@@ -551,5 +551,14 @@
       "web_search_requests": 12
     },
     "cost_usd": 0.54
+  },
+  {
+    "date": "2026-12-30 09:00",
+    "slug": "year-end-security-notice-nco-ipa",
+    "title": "NCOとIPAが年末年始の注意喚起（12/18）：休み明けに発注先から受け取りたい報告",
+    "file": "off-zenn/year-end-security-notice-nco-ipa.md",
+    "written_at": "2026-12-28T19:50:34.445Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
