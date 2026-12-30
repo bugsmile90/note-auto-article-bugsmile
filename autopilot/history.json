@@ -590,5 +590,26 @@
     "written_at": "2026-12-29T03:42:11.338Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2027-01-01 09:00",
+    "pillar": "ai-software",
+    "written_at": "2026-12-30T00:38:21.379Z",
+    "zenn": true,
+    "slug": "llm-api-retry-design-decisions",
+    "title": "LLM APIのリトライは「とりあえず3回」をやめる：429・5xx・タイムアウトを私ならこう分ける",
+    "service": "ai-apps",
+    "status": "scheduled",
+    "fact_check_warnings": 2,
+    "file": "articles/llm-api-retry-design-decisions.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 36,
+      "output_tokens": 15772,
+      "cache_read_input_tokens": 114251,
+      "cache_creation_input_tokens": 80336,
+      "web_search_requests": 4
+    },
+    "cost_usd": 0.42
   }
 ]
