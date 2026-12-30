@@ -611,5 +611,14 @@
       "web_search_requests": 4
     },
     "cost_usd": 0.42
+  },
+  {
+    "date": "2027-01-01 09:00",
+    "slug": "llm-api-retry-design-decisions",
+    "title": "LLM APIのリトライは「とりあえず3回」をやめる：429・5xx・タイムアウトを私ならこう分ける",
+    "file": "off-zenn/llm-api-retry-design-decisions.md",
+    "written_at": "2026-12-30T01:52:28.555Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
