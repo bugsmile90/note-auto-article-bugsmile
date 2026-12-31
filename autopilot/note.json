@@ -289,5 +289,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.2
+  },
+  {
+    "date": "2027-01-02 09:00",
+    "zenn": "articles/backup-restore-test-questions.md",
+    "written_at": "2026-12-31T00:28:16.352Z",
+    "title": "【保存版】年明けに発注先へ送る「バックアップ、戻せますか？」の依頼文と4つの質問",
+    "file": "note-src/backup-restore-test-questions.md",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 6373,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 54773,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.2
   }
 ]
