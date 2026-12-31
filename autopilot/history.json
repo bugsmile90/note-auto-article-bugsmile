@@ -641,5 +641,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.27
+  },
+  {
+    "date": "2027-01-02 09:00",
+    "slug": "backup-restore-test-questions",
+    "title": "バックアップは「取っている」だけでは不十分：新年最初に発注先へ頼む復元テストと4つの質問",
+    "file": "off-zenn/backup-restore-test-questions.md",
+    "written_at": "2026-12-31T01:43:15.119Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
