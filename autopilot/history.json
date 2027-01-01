@@ -650,5 +650,28 @@
     "written_at": "2026-12-31T01:43:15.119Z",
     "status": "zenn refused",
     "cost_usd": 0
+  },
+  {
+    "date": "2027-01-03 09:00",
+    "pillar": "sme",
+    "written_at": "2027-01-01T00:35:52.718Z",
+    "zenn": false,
+    "slug": "domain-server-ownership-check",
+    "title": "ドメインとサーバーの名義が制作会社のままなら要注意：発注前に自社名義にしておきたい4つのもの",
+    "service": "wordpress",
+    "status": "failed",
+    "problems": [
+      "textlint (line 111): 文末が\"。\"で終わっていません。\n理由: 句点は文の境界を明確にし、読み手の理解を助けます\n修正: 適切な文末表現で文を完結させ、句点を追加してください\n例: 「〜です。」「〜ます。」「〜でした。」など"
+    ],
+    "file": "off-zenn/domain-server-ownership-check.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 32,
+      "output_tokens": 18846,
+      "cache_read_input_tokens": 21890,
+      "cache_creation_input_tokens": 105537,
+      "web_search_requests": 1
+    },
+    "cost_usd": 0.47
   }
 ]
