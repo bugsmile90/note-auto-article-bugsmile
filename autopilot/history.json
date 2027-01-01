@@ -673,5 +673,26 @@
       "web_search_requests": 1
     },
     "cost_usd": 0.47
+  },
+  {
+    "date": "2027-01-03 09:00",
+    "pillar": "sme",
+    "written_at": "2027-01-01T01:24:29.785Z",
+    "zenn": true,
+    "slug": "acceptance-check-for-non-engineers",
+    "title": "納品されたシステムの「検収」、何を見ればいい？非エンジニアが当日までに決めておく5つの確認",
+    "service": "quality",
+    "status": "scheduled",
+    "fact_check_warnings": 1,
+    "file": "articles/acceptance-check-for-non-engineers.md",
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 5828,
+      "cache_read_input_tokens": 21409,
+      "cache_creation_input_tokens": 47175,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.18
   }
 ]

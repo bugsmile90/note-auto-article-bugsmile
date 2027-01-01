@@ -307,5 +307,23 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.2
+  },
+  {
+    "date": "2027-01-03 09:00",
+    "zenn": "articles/acceptance-check-for-non-engineers.md",
+    "written_at": "2027-01-01T01:24:29.785Z",
+    "title": "【保存版】システム納品の「検収」で後悔しないために、発注前に決めておきたい5つのこと",
+    "file": "note-src/acceptance-check-for-non-engineers.md",
+    "status": "scheduled",
+    "fact_check_warnings": 0,
+    "model": "claude-sonnet-5-5",
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 6569,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 56057,
+      "web_search_requests": 0
+    },
+    "cost_usd": 0.21
   }
 ]
