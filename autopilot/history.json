@@ -694,5 +694,14 @@
       "web_search_requests": 0
     },
     "cost_usd": 0.18
+  },
+  {
+    "date": "2027-01-03 09:00",
+    "slug": "acceptance-check-for-non-engineers",
+    "title": "納品されたシステムの「検収」、何を見ればいい？非エンジニアが当日までに決めておく5つの確認",
+    "file": "off-zenn/acceptance-check-for-non-engineers.md",
+    "written_at": "2027-01-01T19:50:23.913Z",
+    "status": "zenn refused",
+    "cost_usd": 0
   }
 ]
